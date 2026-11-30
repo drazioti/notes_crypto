@@ -18,7 +18,7 @@
 - ορίζουσα
 - Διαδοχικά ελάχιστα
 - SVP,CVP,SIVP
-- Αναγωγή από το SVP στο CVP
+- [Αναγωγή από το SVP στο CVP](SVPtoCVP/)
 - LLL
 - Babai
 
