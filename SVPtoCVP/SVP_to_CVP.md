@@ -12,7 +12,7 @@ $$L=L(B)=\Big\lbrace\sum_{k=1}^{n} z_k \mathbf{b}_k : z_k\in\mathbb{Z}\Big\rbrac
 
 ## Κατασκευή των πλεγμάτων
 
-Για κάθε $i\lbrace1,\ldots,n\rbrace$, διπλασιάζουμε το $i$-οστό διάνυσμα της βάσης:
+Για κάθε $i\in \lbrace1,\ldots,n\rbrace$, διπλασιάζουμε το $i$-οστό διάνυσμα της βάσης:
 
 $$
 B_i=(\mathbf{b}_1,\ldots,\mathbf{b}_{i-1},2\mathbf{b}_i,\mathbf{b}_{i+1},\ldots,\mathbf{b}_n),
@@ -38,7 +38,7 @@ $$
 
 ## Ορθότητα
 
-Έστω $\mathbf{w}$ ένα συντομότερο μη μηδενικό διάνυσμα του $L$, με
+Έστω $\mathbf{w}$ ένα μικρότερο μη μηδενικό διάνυσμα του $L$, με
 
 $$
 \mathbf{w}=a_1\mathbf{b}_1+\cdots+a_n\mathbf{b}_n,\qquad a_k\in\mathbb{Z}.
