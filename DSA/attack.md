@@ -61,7 +61,7 @@ $$
 που αντιστοιχεί στο πολυώνυμο
 
 $$
-g_{{\bf y}}(x,y)=\lambda_1 q+\lambda_3 B+(\lambda_2 q +\lambda_3 A)x+\lambda_3 y = (\lambda_1+\lambda_2)q + \lambda_3f_3(x,y)
+g_{{\bf y}}(x,y)=\lambda_1 q+\lambda_3 B+(\lambda_2 q +\lambda_3 A)x+\lambda_3 y = (\lambda_1+\lambda_2x)q + \lambda_3f_3(x,y)
 $$
 
 και έχει την ιδιότητα
